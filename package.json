@@ -1,1 +1,1 @@
-{"name":"nihonpath","private":true,"type":"module","engines":{"node":">=24.0.0 <25"},"scripts":{"dev":"node server/start.mjs","start":"node server/start.mjs","test":"node --test server/auth.test.mjs","owner":"node server/owner.mjs"}}
+{"name":"nihonpath","private":true,"type":"module","engines":{"node":">=24.0.0 <25"},"scripts":{"dev":"node server/start.mjs","start":"node server/start.mjs","test":"node --test server/auth.test.mjs server/content.test.mjs","owner":"node server/owner.mjs"}}
