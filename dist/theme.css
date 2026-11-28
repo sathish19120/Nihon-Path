@@ -29,5 +29,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .pricing .plan button{margin-top:auto}
 @media(max-width:900px){.pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing .plan.pop{transform:none}}
 @media(max-width:520px){.pricing .plans{grid-template-columns:1fr}}
+/* Class actions share the app's polished charcoal-and-coral treatment. */
+.card .study{position:absolute;right:18px;bottom:18px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 18px;border:1px solid #13222b;border-radius:12px;background:#13222b!important;color:#fffefa!important;font:700 14px/1.25 'DM Sans',system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 10px #13222b20;transition:transform .16s ease,box-shadow .16s ease,background .16s ease}
+.card .study:hover{background:#263c45!important;transform:translateY(-2px);box-shadow:0 8px 16px #13222b2b}.card .study:active{transform:translateY(0)}
+.card .deep-link{min-height:44px;display:inline-flex;align-items:center;border:1px solid #c9dfd3;transition:transform .16s ease,box-shadow .16s ease}.card .deep-link:hover{transform:translateY(-2px);box-shadow:0 6px 14px #13222b15}
+@media(prefers-reduced-motion:reduce){.card .study,.card .deep-link{transition:none}.card .study:hover,.card .deep-link:hover{transform:none}}
 /* Shared tokens are also available for the future checkout screens. */
 .checkout,.payment-panel{background:#fffefa;color:#13222b;border:1px solid #e7e5df;border-radius:20px}.payment-summary{background:#e6f3ed;color:#13222b}
