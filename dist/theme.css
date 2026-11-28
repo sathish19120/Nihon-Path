@@ -22,5 +22,12 @@ nav button[aria-pressed=true],.answers button[aria-pressed=true]{background:#132
 input[type=text],input[type=password],input[type=email],textarea{background:#fffefa!important;color:#13222b!important;border-color:#d8ddd5!important}.password-row button{background:#f1eee8!important;color:#40564d!important}input[type=checkbox]{accent-color:#21634e!important}.actions button{color:#40564d!important}.account-footer,small,.muted,.storage-note{color:#65747b!important}details{background:#f1f3eb!important;border-color:#e0e5da!important}summary{color:#40564d!important}.demo-note{background:transparent!important}.wrong{background:#fff0e9!important;color:#8c3528!important}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline-color:#c84837!important}
 .account .panel{background:transparent!important}
+/* Keep Free, Monthly, Quarterly and Yearly in one balanced desktop row. */
+.pricing .plans{max-width:1120px;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:16px}
+.pricing .plan{display:flex;flex-direction:column;min-width:0}
+.pricing .plan small{display:block;margin-bottom:16px}
+.pricing .plan button{margin-top:auto}
+@media(max-width:900px){.pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing .plan.pop{transform:none}}
+@media(max-width:520px){.pricing .plans{grid-template-columns:1fr}}
 /* Shared tokens are also available for the future checkout screens. */
 .checkout,.payment-panel{background:#fffefa;color:#13222b;border:1px solid #e7e5df;border-radius:20px}.payment-summary{background:#e6f3ed;color:#13222b}

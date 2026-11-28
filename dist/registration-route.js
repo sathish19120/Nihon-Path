@@ -1,0 +1,1 @@
+(()=>{if(new URLSearchParams(location.search).get('view')!=='register')return;const tab=document.querySelector('[data-view="register"]');if(tab&&!(window.NihonPathSession?.user)&&!location.hash)tab.click()})();
