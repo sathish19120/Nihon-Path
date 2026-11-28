@@ -1,0 +1,17 @@
+/* Classic NihonPath palette, preserving the premium account layout. */
+:root{--ink:#13222b;--muted:#65747b;--gold:#dce5ff;--line:#d9dedf;--green:#26375a}
+body{background:#f9f7f1;color:#13222b}
+.story{background:#18283f;color:#fffefa}
+.story:before{background:radial-gradient(ellipse at 80% 20%,#52689344,transparent 60%),repeating-linear-gradient(90deg,transparent 0 80px,#ffffff03 81px 82px)}
+.brand>span,h1 em{color:#dce5ff}.brand i{color:#c3cee2;border-color:#dce5ff55}
+.story .eyebrow,.story-description{color:#bfcbdf}
+.journey span{color:#c7d3e7;border-color:#a9bad255}.journey span:first-child{background:#dce5ff;color:#26375a;border-color:#dce5ff}.journey b{background:#a9bad255}.journey-label,.story-footer{color:#a9bad2}
+.sun{background:linear-gradient(#dce5ff,#8297c4)}.mountain{background:#354967}.mountain.near{background:#243852}.water{border-color:#dce5ff18;background:repeating-linear-gradient(0deg,transparent 0 16px,#c2d2ef0a 17px 18px)}.japanese{color:#c7d3e7}
+.account-side{background:radial-gradient(ellipse at top right,#edf0f7,transparent 55%),#fffefa}
+.topbar>span,.account>.eyebrow{color:#65747b}.topbar a{color:#465570;border-color:#bdc7d8}
+.welcome-mark{background:#edf0f8;border-color:#d8deeb;color:#465b7e}
+.account-tabs{background:#edf0f5;border-color:#dce1eb}.account-tabs button{color:#596b80}.account-tabs button[aria-pressed=true]{background:white;color:#26375a;box-shadow:0 2px 5px #26375a12}
+label{color:#34445b}input[type=text],input[type=email],input[type=password]{border-color:#d7dce5;color:#26375a}input:focus{border-color:#526b96;box-shadow:0 0 0 3px #526b9612}input[type=checkbox]{accent-color:#26375a}.password-row button{background:#f0f3f8;color:#526584}
+button[type=submit],.button.primary{background:linear-gradient(110deg,#26375a,#344b75);border-color:#26375a;color:white;box-shadow:0 5px 14px #26375a17}button[type=submit]:hover{box-shadow:0 8px 18px #26375a28}.actions button{color:#465d84}
+small{color:#65747b}.feedback{background:#edf1fa;color:#26375a;border-color:#d8e0ef}details{background:#f0f3f8;border-color:#dfe5ef}summary{color:#526584}.demo-note{background:transparent;border-top-color:#dfe5ef}.demo-note p{color:#65747b}.badge{background:#e9edf7;color:#465d84}.account-footer{color:#65747b}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline-color:#526b96}

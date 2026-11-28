@@ -1,0 +1,35 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 4173
+      DATA_DIR: /app/.data
+      APP_ORIGIN: https://${APP_DOMAIN:?Set APP_DOMAIN in your private .env file}
+      RESEND_API_KEY: ${RESEND_API_KEY:?Configure the email API key privately}
+      MAIL_FROM: ${MAIL_FROM:?Configure a verified sender privately}
+    volumes:
+      - account_data:/app/.data
+    expose:
+      - "4173"
+  web:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      APP_DOMAIN: ${APP_DOMAIN:?Set APP_DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - tls_data:/data
+      - tls_config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+volumes:
+  account_data:
+  tls_data:
+  tls_config:

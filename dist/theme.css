@@ -1,0 +1,26 @@
+/* Shared NihonPath brand palette: cream, coral, charcoal and mint. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--ink:#13222b!important;--muted:#65747b!important;--cream:#f9f7f1!important;--paper:#fffefa!important;--coral:#ff6e5b!important;--accent:#c84837!important;--mint:#b8e6d3!important;--line:#e7e5df!important;--navy:#13222b!important;--green:#13222b!important;--gold:#ff6e5b!important}
+body{background:#f9f7f1!important;color:#13222b!important;font-family:'DM Sans',system-ui,sans-serif!important}
+.brand b,.brand>span{color:#ff6e5b!important}
+.nav,.back,.topbar a{color:#13222b!important}
+.hero{background:#f9f7f1!important;color:#13222b!important}.hero h1,h1,h2.welcome-title{color:#13222b!important}.hero h1 em{color:#ff6e5b!important}.hero p{color:#65747b!important}.hero h1,.intro h1,.welcome-title{font-family:'Playfair Display',Georgia,serif!important}
+.eyebrow,.hero .tag,.intro .eyebrow{background:#e6f3ed!important;color:#21634e!important}.eyebrow{border-radius:99px;padding:7px 12px;width:fit-content;letter-spacing:normal!important}.eyebrow i{background:#36ad78!important}
+.card,.lesson,.plan,.panel,.study-dialog,.modal-box{background:#fffefa!important;border-color:#e7e5df!important;color:#13222b!important}
+.card.free,.lesson.free{border-color:#ff6e5b!important}.card:nth-child(-n+3){border-color:#ff6e5b!important}
+.badge,.tag{background:#fff0ec!important;color:#a23d30!important}.chips .chip,.word,.lesson-card{background:#f3f0e8!important;color:#13222b!important}
+.cta,.primary,button[type=submit],.button.primary{background:#ff6e5b!important;border-color:#ff6e5b!important;color:#13222b!important;box-shadow:0 5px 16px #ff6e5b24!important}
+.cta.secondary{background:transparent!important;color:#13222b!important;border-color:#cdd5d0!important;box-shadow:none!important}
+.nav-btn,.study,.plan.pop{background:#13222b!important;color:#fffefa!important}.plan.pop small{color:#c1cec8!important}.plan.pop button{background:#ff6e5b!important;color:#13222b!important}
+.plan:not(.pop) button{background:#f1eee8!important;color:#13222b!important}
+.career,.module,.progress-panel,.notice,.feedback,.example,.check,.quiz{background:#e6f3ed!important;color:#13222b!important}.career{background:#b8e6d3!important}.module p,.module li,.notice p,.example p,.check p{color:#405e52!important}
+.fact{background:#fffefa!important;color:#21634e!important}.progress i,.meter>i{background:#ff6e5b!important}.progress-panel progress{accent-color:#ff6e5b!important}.level:first-child{background:#13222b!important;color:#fffefa!important}
+nav button[aria-pressed=true],.answers button[aria-pressed=true]{background:#13222b!important;color:#fffefa!important;border-color:#13222b!important}
+.story{background:#13222b!important;color:#fffefa!important}.story:before{background:radial-gradient(ellipse at 80% 20%,#b8e6d318,transparent 60%)!important}.story h1{color:#fffefa!important}.story h1 em{color:#ff8b78!important}.story .eyebrow{background:#29493f!important;color:#d0eadd!important}.story-description{color:#c1d1c8!important}.brand i,.story-footer,.journey-label{color:#c1d1c8!important}.journey span{color:#d0eadd!important;border-color:#b8e6d355!important}.journey span:first-child{background:#ff6e5b!important;border-color:#ff6e5b!important;color:#13222b!important}.journey b{background:#b8e6d355!important}
+.sun{background:#ffd99c!important}.mountain{background:#456459!important}.mountain.near{background:#29483e!important}.japanese{color:#c8e3d4!important}
+.account-side{background:#f9f7f1!important}.welcome-mark{background:#e6f3ed!important;color:#21634e!important;border-color:#d1e7db!important}.account-tabs{background:#efede5!important;border-color:#e7e5df!important}.account-tabs button{color:#52635d!important}.account-tabs button[aria-pressed=true]{background:#fffefa!important;color:#13222b!important;border-color:transparent!important}
+input[type=text],input[type=password],input[type=email],textarea{background:#fffefa!important;color:#13222b!important;border-color:#d8ddd5!important}.password-row button{background:#f1eee8!important;color:#40564d!important}input[type=checkbox]{accent-color:#21634e!important}.actions button{color:#40564d!important}.account-footer,small,.muted,.storage-note{color:#65747b!important}details{background:#f1f3eb!important;border-color:#e0e5da!important}summary{color:#40564d!important}.demo-note{background:transparent!important}.wrong{background:#fff0e9!important;color:#8c3528!important}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline-color:#c84837!important}
+.account .panel{background:transparent!important}
+/* Shared tokens are also available for the future checkout screens. */
+.checkout,.payment-panel{background:#fffefa;color:#13222b;border:1px solid #e7e5df;border-radius:20px}.payment-summary{background:#e6f3ed;color:#13222b}
