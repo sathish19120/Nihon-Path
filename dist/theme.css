@@ -39,3 +39,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(prefers-reduced-motion:reduce){.card .study,.card .deep-link{transition:none}.card .study:hover,.card .deep-link:hover{transform:none}}
 /* Shared tokens are also available for the future checkout screens. */
 .checkout,.payment-panel{background:#fffefa;color:#13222b;border:1px solid #e7e5df;border-radius:20px}.payment-summary{background:#e6f3ed;color:#13222b}
+/* Subtle interaction for each pricing option, including keyboard focus. */
+.pricing .plan{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.pricing .plan:hover,.pricing .plan:focus-within{transform:translateY(-7px);border-color:#ff6e5b!important;box-shadow:0 14px 34px #1833271c,0 0 0 2px #ff6e5b55}
+.pricing .plan.pop:hover,.pricing .plan.pop:focus-within{box-shadow:0 16px 38px #13222b33,0 0 0 3px #ff8b7c}
+@media(prefers-reduced-motion:reduce){.pricing .plan{transition:none}.pricing .plan:hover,.pricing .plan:focus-within{transform:none}}
