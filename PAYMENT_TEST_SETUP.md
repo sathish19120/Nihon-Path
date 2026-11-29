@@ -1,0 +1,10 @@
+# Razorpay test checkout (sandbox only)
+
+This is a non-recurring, one-time TEST transaction prototype. It does not create a subscription, enable paid access, generate a UPI QR itself, process webhooks, or accept live keys. Cashfree remains unconnected. UPI availability depends on your Razorpay sandbox/account. Treat prices including 18% as illustrative, not tax advice.
+
+1. Create a Razorpay merchant account and generate TEST MODE credentials. Never commit credentials or paste them in chat.
+2. In Vercel project settings, use Preview environment variables for a test deployment: RAZORPAY_TEST_ENABLED=1, RAZORPAY_KEY_ID=rzp_test_..., RAZORPAY_KEY_SECRET=<test secret>, SUPABASE_URL=<project URL>, SUPABASE_PUBLISHABLE_KEY=<publishable key>, and APP_ORIGIN=<exact HTTPS test deployment origin without slash>. Store secrets as sensitive. Redeploy. Do not set these in production while testing.
+3. Ensure Supabase authentication and email confirmation are working. Sign in on the exact APP_ORIGIN URL, choose Razorpay on the plan page, and click Try Razorpay test checkout. Use only Razorpay's official test payment methods. The server creates a fixed-price test order and verifies the checkout HMAC plus provider-captured status. No subscription activation occurs.
+4. Test invalid signatures, mismatched account/order/amount, failed and pending captures, repeated callbacks, and an actual provider sandbox transaction. Confirm Vercel deployed the API routes. If a preview URL changes, update APP_ORIGIN and redeploy.
+
+Before enabling real payments: secure all premium content; implement authenticated server-side persistence, signed webhook validation with durable idempotency and ordering, actual subscription lifecycle and refund logic, legal pricing and tax review, monitoring, rate limits, and independent security review. Remove the hard sandbox-only guard only as part of a separately reviewed production integration. Never expose the API secret, Supabase secret key, or service role key in browser code or git.
