@@ -6,7 +6,7 @@ for(const name of readdirSync(out).filter(n=>n.endsWith('.html'))){
   html=html.replace('<script src="account-link.js"></script>', '<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-account-link.js"></script>');
  }
  if(name==='checkout.html'){
-  html=html.replace('<script src="checkout.js"></script>', '<script src="checkout.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-checkout-account.js"></script><script src="https://checkout.razorpay.com/v1/checkout.js"></script><script src="razorpay-test-checkout.js"></script>');
+  html=html.replace('<script src="checkout.js"></script>', '<script src="checkout.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-checkout-account.js"></script><script src="https://checkout.razorpay.com/v1/checkout.js"></script><script src="razorpay-test-checkout.js"></script><script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script><script src="cashfree-test-checkout.js"></script>');
  }
  if(name==='login.html'){
   html=html.replace('<script src="account.js"></script>','<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-progress.js"></script><script src="supabase-account.js"></script>')
