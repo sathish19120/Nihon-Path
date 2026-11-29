@@ -3,32 +3,32 @@ const deepLessons={
   "N5": [
     {
       "title": "Hiragana essentials",
-      "explanation": "Learn the five vowel sounds: あ a · い i · う u · え e · お o.",
+      "explanation": "Learn the five Japanese vowel sounds: あ a · い i · う u · え e · お o. English comparisons are approximate; keep each vowel steady and short.",
       "vocab": [
         [
           "あ",
           "a",
-          "a as in father"
+          "approximately a in father; keep it short"
         ],
         [
           "い",
           "i",
-          "ee as in see"
+          "approximately ee in see; keep it short"
         ],
         [
           "う",
           "u",
-          "oo as in food"
+          "approximately oo, with less lip rounding; keep it short"
         ],
         [
           "え",
           "e",
-          "e as in bed"
+          "approximately e in bed; keep it short"
         ],
         [
           "お",
           "o",
-          "o as in orange"
+          "approximately a short, steady o; avoid an English-style glide"
         ]
       ],
       "question": "Which character is “a”?",
@@ -3380,7 +3380,7 @@ const deepLessons={
     },
     {
       "title": "Advanced conditions",
-      "explanation": "ない限り means unless, or as long as a negative condition holds. Once that condition changes, the consequence is no longer guaranteed.",
+      "explanation": "ない限り means “unless” or “as long as the condition remains unmet.” Changing the condition does not by itself guarantee that the consequence will occur.",
       "example": "問題が解決しない限り、再開できません。",
       "translation": "We cannot resume unless the problem is resolved.",
       "vocab": [
@@ -4374,7 +4374,7 @@ const deepLessons={
     },
     {
       "title": "Fine grammar distinctions",
-      "explanation": "Differentiate inability from unwillingness. かねる politely states difficulty complying; かねない warns that an undesirable possibility could occur.",
+      "explanation": "Do not confuse these forms: かねる politely expresses difficulty or inability to comply; かねない warns that an undesirable event may occur.",
       "example": "その条件では、お引き受けしかねます。",
       "translation": "Under those conditions, I am unable to accept.",
       "vocab": [
