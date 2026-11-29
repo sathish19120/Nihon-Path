@@ -5,6 +5,9 @@ for(const name of readdirSync(out).filter(n=>n.endsWith('.html'))){
  if(name!=='login.html'){
   html=html.replace('<script src="account-link.js"></script>', '<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-account-link.js"></script>');
  }
+ if(name==='checkout.html'){
+  html=html.replace('<script src="checkout.js"></script>', '<script src="checkout.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-checkout-account.js"></script>');
+ }
  if(name==='login.html'){
   html=html.replace('<script src="account.js"></script>','<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-progress.js"></script><script src="supabase-account.js"></script>')
    .replace('<script src="account-dashboard.js"></script>','').replace('<script src="account-photo.js"></script>','')
