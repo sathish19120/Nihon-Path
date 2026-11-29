@@ -19,6 +19,11 @@ for(const name of lockedAssets)rmSync(`${out}/${name}`,{force:true});
  if(start<0||end<0)throw Error('Cannot safely remove premium N5 lessons from homepage.');
  html=html.slice(0,start)+html.slice(end);
  html=html.replace('0 / 12','0 / 3');
+ html=html.replace('Open any lesson to study vocabulary, grammar and a short check. Your completed lessons are saved in this browser.','Start with three free lessons. The other N5 lessons are shown below and will unlock when premium access is available.');
+ const titles=JSON.stringify(catalogs.N5.slice(3)).replace(/</g,'\\u003c');
+ const preview=`<style>.lesson.locked-preview{background:#eeece6;border-color:#d6d3cc;color:#5d696d}.locked-preview .lock-label{color:#536369;font-weight:700}.locked-preview .locked-plan{display:inline-block;margin-top:14px;padding:10px 14px;border-radius:9px;background:#d9d7d0;color:#34444a;font-weight:700}</style><script>(()=>{const titles=${titles},grid=document.getElementById('lessonGrid');function addLocked(){if(grid.querySelector('.locked-preview'))return;titles.forEach((title,i)=>{const card=document.createElement('article');card.className='lesson locked-preview';const label=document.createElement('span');label.className='lock-label';label.textContent='🔒 PREMIUM LESSON';const number=document.createElement('div');number.className='num';number.textContent='LESSON '+String(i+4).padStart(2,'0');const heading=document.createElement('h3');heading.textContent=title;const link=document.createElement('a');link.className='locked-plan';link.href='#pricing';link.textContent='View plans';card.append(label,number,heading,link);grid.append(card)})}new MutationObserver(addLocked).observe(grid,{childList:true});addLocked()})();</script>`;
+ if(!html.includes('</body>'))throw Error('Homepage body missing.');
+ html=html.replace('</body>',preview+'</body>');
  writeFileSync(path,html);
 }
 for(const name of readdirSync(out).filter(n=>n.endsWith('.html'))){
