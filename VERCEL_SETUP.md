@@ -21,3 +21,7 @@ Run `supabase/progress-setup.sql` in the NihonPath project's SQL Editor, then de
 ## Subscription foundation (not live)
 
 `supabase/entitlements-foundation.sql` prepares an owner-readable entitlement table and a protected lesson table. It does not connect payments or move existing lesson content. The static website still publishes lesson content; running this SQL does not secure it. Do not accept payments until content is moved behind access checks and a tested, signature-verified payment integration manages entitlements. The SQL can be reviewed and applied in a test project; it does not grant subscriptions.
+
+## Payment provider preview
+
+Checkout lets visitors select Cashfree or Razorpay as a preview. Both remain disabled: there are no provider integrations, orders, subscriptions, webhooks, or payment collection. To activate either provider, provision merchant accounts and test credentials privately, implement server-side order/subscription creation, verify signed payment and webhook events, enforce idempotency, store entitlements server-side, secure lesson content, and validate the complete test-mode flow. Never put provider secret keys in the browser or repository.
