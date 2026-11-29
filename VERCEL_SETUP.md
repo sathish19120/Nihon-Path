@@ -13,3 +13,7 @@ Limitations: course progress remains in browser storage and does not sync betwee
 ## Enable user profiles
 
 Run the complete `supabase/profile-setup.sql` in the SQL Editor of the NihonPath Supabase project. It creates the profile table, a private avatar bucket, and per-user access policies. Deploy the updated files to Vercel. Signed-in users can then save their display name and upload or remove a JPEG, PNG or WebP profile photo (up to 5 MB). Existing login accounts do not need to be recreated. Test with two users before release. Learning progress, payments and administrator features remain separate work.
+
+## Enable learning progress backup
+
+Run `supabase/progress-setup.sql` in the NihonPath project's SQL Editor, then deploy the updated app. In My account, use Save progress to account on the first device and Restore from account on another device. Sync is manual; existing guest/browser progress is included only if the user chooses Save. Restore replaces this browser's learning data after confirmation and retains a local backup. If a newer account copy exists, saving is stopped to prevent overwriting it; resolve differences before restoring. Test with two accounts and devices before public use. This does not implement subscription access or secure premium lessons.
