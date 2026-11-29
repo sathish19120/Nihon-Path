@@ -9,3 +9,7 @@ This is a static Vercel deployment with Supabase email/password authentication. 
 5. Visit the site, create an account, confirm the email, and sign in with email and password. Existing SQLite users cannot sign in until they create a Supabase account.
 
 Limitations: course progress remains in browser storage and does not sync between devices. Profile photos, admin roles and the old account dashboard are not migrated. Subscriptions and payments are not implemented. Lesson locks are a preview UI, not secure access control; paid material ships in public files. Do not accept payments or claim paid access is protected until server-side entitlements and protected content are implemented. No migration SQL is required for this version's login.
+
+## Enable user profiles
+
+Run the complete `supabase/profile-setup.sql` in the SQL Editor of the NihonPath Supabase project. It creates the profile table, a private avatar bucket, and per-user access policies. Deploy the updated files to Vercel. Signed-in users can then save their display name and upload or remove a JPEG, PNG or WebP profile photo (up to 5 MB). Existing login accounts do not need to be recreated. Test with two users before release. Learning progress, payments and administrator features remain separate work.
