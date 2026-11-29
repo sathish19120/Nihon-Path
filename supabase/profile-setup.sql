@@ -25,4 +25,10 @@ drop policy if exists nihonpath_avatar_update on storage.objects;
 create policy nihonpath_avatar_update on storage.objects for update to authenticated using (bucket_id = 'nihonpath-avatars' and name = (select auth.uid())::text || '/avatar') with check (bucket_id = 'nihonpath-avatars' and name = (select auth.uid())::text || '/avatar');
 drop policy if exists nihonpath_avatar_delete on storage.objects;
 create policy nihonpath_avatar_delete on storage.objects for delete to authenticated using (bucket_id = 'nihonpath-avatars' and name = (select auth.uid())::text || '/avatar');
+-- Add optional study details to existing NihonPath profiles. Safe to rerun.
+alter table public.nihonpath_user_profiles
+  add column if not exists country text not null default '' check (char_length(country) <= 80),
+  add column if not exists target_level text not null default '' check (target_level in ('', 'N5', 'N4', 'N3', 'N2', 'N1')),
+  add column if not exists learning_goal text not null default '' check (char_length(learning_goal) <= 200);
+
 commit;
