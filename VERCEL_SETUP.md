@@ -4,7 +4,7 @@ This is a static Vercel deployment with Supabase email/password authentication. 
 
 1. Upload all the project files to the root of the GitHub repository. Remove the old root `Dockerfile` from GitHub: its replacement is `deploy/Dockerfile`.
 2. In Vercel project settings, set Framework Preset to Other, Root Directory to `./`, and disable any dashboard build/output overrides that conflict with `vercel.json`. Redeploy the latest commit. The output is `vercel-output` and the build command is `node scripts/build-vercel.mjs`. The deployed website should no longer show the container build log.
-3. Supabase Authentication > URL Configuration: set Site URL to `https://nihonpath-blush.vercel.app` and add `https://nihonpath-blush.vercel.app/login.html` to Redirect URLs. Also add your eventual custom domain when ready. Keep signup confirmation enabled.
+3. Supabase Authentication > URL Configuration: set Site URL to `https://nihonpath-flame.vercel.app` and add `https://nihonpath-flame.vercel.app/login.html` to Redirect URLs. Add any other active domain and its login callback separately. Keep signup confirmation enabled. The sign-in page can request a fresh confirmation email; old or already used links cannot be reused.
 4. Configure custom SMTP in Supabase Authentication for emails to real users. Before that, the default email service is for testing and has restrictions. No Resend environment variables are needed in Vercel for this static deployment.
 5. Visit the site, create an account, confirm the email, and sign in with email and password. Existing SQLite users cannot sign in until they create a Supabase account.
 
