@@ -17,3 +17,7 @@ Run the complete `supabase/profile-setup.sql` in the SQL Editor of the NihonPath
 ## Enable learning progress backup
 
 Run `supabase/progress-setup.sql` in the NihonPath project's SQL Editor, then deploy the updated app. In My account, use Save progress to account on the first device and Restore from account on another device. Sync is manual; existing guest/browser progress is included only if the user chooses Save. Restore replaces this browser's learning data after confirmation and retains a local backup. If a newer account copy exists, saving is stopped to prevent overwriting it; resolve differences before restoring. Test with two accounts and devices before public use. This does not implement subscription access or secure premium lessons.
+
+## Subscription foundation (not live)
+
+`supabase/entitlements-foundation.sql` prepares an owner-readable entitlement table and a protected lesson table. It does not connect payments or move existing lesson content. The static website still publishes lesson content; running this SQL does not secure it. Do not accept payments until content is moved behind access checks and a tested, signature-verified payment integration manages entitlements. The SQL can be reviewed and applied in a test project; it does not grant subscriptions.
