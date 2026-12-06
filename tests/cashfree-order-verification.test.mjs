@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {verifiedCashfreePayment as verify} from '../lib/cashfree-order-verification.js';
+const expected={orderId:'np_123',userId:'user-1',amountPaise:353882};
+const order={order_id:'np_123',customer_details:{customer_id:'user-1'},order_currency:'INR',order_amount:3538.82,order_status:'PAID'};
+const payment={order_id:'np_123',cf_payment_id:1234,payment_status:'SUCCESS',payment_currency:'INR',payment_amount:3538.82};
+const args=()=>({expected,order,payments:[payment]});
+test('only a matching paid order and successful payment are accepted',()=>assert.deepEqual(verify(args()),{...expected,paymentId:'1234'}));
+test('wrong order, user, currency, amount and pending orders are rejected',()=>{for(const patch of [{order_id:'wrong'},{customer_details:{customer_id:'other'}},{order_currency:'USD'},{order_amount:1},{order_status:'ACTIVE'}])assert.equal(verify({...args(),order:{...order,...patch}}),null)});
+test('failed, wrong, ambiguous and missing payment attempts are rejected',()=>{for(const patch of [{payment_status:'FAILED'},{order_id:'wrong'},{payment_currency:'USD'},{payment_amount:1},{cf_payment_id:null}])assert.equal(verify({...args(),payments:[{...payment,...patch}]}),null);assert.equal(verify({...args(),payments:[payment,payment]}),null);assert.equal(verify({...args(),payments:[]}),null)});
